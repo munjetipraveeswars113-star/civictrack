@@ -17,7 +17,8 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter>
+      {/* UPDATE THE LINE BELOW */}
+      <BrowserRouter basename="/civictrack"> 
         <Navbar />
         <Routes>
           <Route path="/" element={<Index />} />
